@@ -54,3 +54,7 @@ app.*.map.json
 
 # Cache du CLI Supabase (regenere a chaque commande, rien a versionner)
 /supabase/.temp/
+
+# Variables d environnement locales (cles, secrets)
+.env
+.env.*
